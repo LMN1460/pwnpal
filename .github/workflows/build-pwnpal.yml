@@ -8,7 +8,7 @@
 #
 # Board matrix (all defines live in the Feberis fork's configs.h):
 #   feberis-pro / feberis  -> classic ESP32   (VERIFIED on hardware: Feberis Pro)
-#   flipper-devboard       -> official Flipper WiFi devboard, ESP32-S2   (best-effort)
+#   flipper-devboard       -> official Flipper WiFi devboard, ESP32-S2   (VERIFIED on hardware)
 #   multiboard-s3          -> ESP32-S3 multiboard                        (best-effort)
 #   devboard-pro           -> Marauder Dev Board Pro (Flipper hat), S3   (best-effort)
 # fail-fast is off, so an unsupported board never blocks the others.
