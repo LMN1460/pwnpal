@@ -56,9 +56,8 @@ jobs:
           - name: flipper-devboard
             flag: MARAUDER_FLIPPER
             chip: esp32s2
-            fqbn: "esp32:esp32:esp32s2:PartitionScheme=min_spiffs,FlashSize=4M"
+            fqbn: "esp32:esp32:esp32s2:PartitionScheme=min_spiffs,FlashSize=4M,PSRAM=disabled"
             boot_addr: "0x1000"
-            experimental: true
           - name: multiboard-s3
             flag: MARAUDER_MULTIBOARD_S3
             chip: esp32s3
